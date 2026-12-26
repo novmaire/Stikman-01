@@ -1,0 +1,6 @@
+{
+  "name": "Lima Menit Lagi — Animasi 2D",
+  "description": "Film animasi 2D minimalist stickman berdurasi 63 detik (9:16) berdasarkan storyboard Lima Menit Lagi, lengkap dengan musik komedi, efek suara, narasi, watermark, dan ekspor MP4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
